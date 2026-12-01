@@ -6,7 +6,7 @@ const niceMercenariesA: NiceMercenary[] = makeMercenariesNiceA(mercenaries);
 const niceMercenariesB: NiceMercenary[] = makeMercenariesNiceB(mercenaries);
 const niceMercenariesC: NiceMercenary[] = makeMercenariesNiceC(mercenaries);
 
-console.log(groupBy(mercenaries));
+console.log(groupBy(mercenaries, "role"));
 console.log(groupBy(mercenaries, "hp"));
 console.log(getByRoles(mercenaries, ["attacker", "defender"]));
 
