@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "./dist",
-    "module": "nodenext",
+    "module": "node20",
     "target": "esnext",
     "noEmitOnError": true,
     "noUncheckedIndexedAccess": true,

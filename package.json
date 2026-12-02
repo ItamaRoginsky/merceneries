@@ -1,6 +1,4 @@
 {
-  "name": "mercenariests",
-  "version": "1.0.0",
   "scripts": {
     "lint": "eslint .",
     "build": "tsc",
